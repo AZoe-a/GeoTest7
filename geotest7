@@ -1,0 +1,1689 @@
+<!DOCTYPE html>
+<!-- saved from url=(0274)file:///C:/Users/nuris/OneDrive/Desktop/%D0%93%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F%20&%20%D0%93%D0%B5%D0%BE%D1%8D%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D0%BA%D0%B0%20%D0%A2%D0%B5%D1%81%D1%82%20%D0%9F%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%81%D1%8B.html -->
+<html lang="kk" class="dark"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>География &amp; Геоэкономика Тест Платформасы</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="./География &amp; Геоэкономика Тест Платформасы 1_files/saved_resource"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <!-- Inter Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="./География &amp; Геоэкономика Тест Платформасы 1_files/css2" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .fade-in { animation: fadeIn 0.25s ease-out; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    /* Custom scrollbar */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+    .dark ::-webkit-scrollbar-thumb { background: #475569; }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Inter, system-ui, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.sticky{position:sticky}.inset-0{inset:0px}.bottom-5{bottom:1.25rem}.right-5{right:1.25rem}.top-0{top:0px}.z-30{z-index:30}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.ml-auto{margin-left:auto}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-10{margin-top:2.5rem}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-2\.5{height:0.625rem}.h-4{height:1rem}.h-full{height:100%}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-4{width:1rem}.w-full{width:100%}.min-w-\[110px\]{min-width:110px}.min-w-\[130px\]{min-width:130px}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-6xl{max-width:72rem}.max-w-\[55\%\]{max-width:55%}.max-w-full{max-width:100%}.max-w-sm{max-width:24rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.cursor-not-allowed{cursor:not-allowed}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.list-disc{list-style-type:disc}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.items-stretch{align-items:stretch}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.space-y-0\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.125rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.125rem * var(--tw-space-y-reverse))}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.whitespace-nowrap{white-space:nowrap}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.rounded-md{border-radius:0.375rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138 / var(--tw-border-opacity, 1))}.border-emerald-100{--tw-border-opacity:1;border-color:rgb(209 250 229 / var(--tw-border-opacity, 1))}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208 / var(--tw-border-opacity, 1))}.border-indigo-200{--tw-border-opacity:1;border-color:rgb(199 210 254 / var(--tw-border-opacity, 1))}.border-indigo-300{--tw-border-opacity:1;border-color:rgb(165 180 252 / var(--tw-border-opacity, 1))}.border-rose-100{--tw-border-opacity:1;border-color:rgb(255 228 230 / var(--tw-border-opacity, 1))}.border-rose-200{--tw-border-opacity:1;border-color:rgb(254 205 211 / var(--tw-border-opacity, 1))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-indigo-600{--tw-border-opacity:1;border-color:rgb(79 70 229 / var(--tw-border-opacity, 1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-indigo-50{--tw-bg-opacity:1;background-color:rgb(238 242 255 / var(--tw-bg-opacity, 1))}.bg-indigo-50\/50{background-color:rgb(238 242 255 / 0.5)}.bg-indigo-50\/70{background-color:rgb(238 242 255 / 0.7)}.bg-indigo-600{--tw-bg-opacity:1;background-color:rgb(79 70 229 / var(--tw-bg-opacity, 1))}.bg-rose-50{--tw-bg-opacity:1;background-color:rgb(255 241 242 / var(--tw-bg-opacity, 1))}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-200{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-slate-900\/50{background-color:rgb(15 23 42 / 0.5)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/15{background-color:rgb(255 255 255 / 0.15)}.bg-white\/20{background-color:rgb(255 255 255 / 0.2)}.bg-white\/90{background-color:rgb(255 255 255 / 0.9)}.bg-white\/80{background-color:rgb(255 255 255 / 0.8)}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-indigo-600{--tw-gradient-from:#4f46e5 var(--tw-gradient-from-position);--tw-gradient-to:rgb(79 70 229 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-blue-600{--tw-gradient-to:rgb(37 99 235 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #2563eb var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-blue-500{--tw-gradient-to:#3b82f6 var(--tw-gradient-to-position)}.to-sky-500{--tw-gradient-to:#0ea5e9 var(--tw-gradient-to-position)}.p-1{padding:0.25rem}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.pl-5{padding-left:1.25rem}.pt-1{padding-top:0.25rem}.pt-2{padding-top:0.5rem}.pt-3{padding-top:0.75rem}.pt-4{padding-top:1rem}.text-left{text-align:left}.text-center{text-align:center}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-0.025em}.tracking-wider{letter-spacing:0.05em}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9 / var(--tw-text-opacity, 1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105 / var(--tw-text-opacity, 1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.text-indigo-100{--tw-text-opacity:1;color:rgb(224 231 255 / var(--tw-text-opacity, 1))}.text-indigo-600{--tw-text-opacity:1;color:rgb(79 70 229 / var(--tw-text-opacity, 1))}.text-indigo-700{--tw-text-opacity:1;color:rgb(67 56 202 / var(--tw-text-opacity, 1))}.text-indigo-900{--tw-text-opacity:1;color:rgb(49 46 129 / var(--tw-text-opacity, 1))}.text-rose-600{--tw-text-opacity:1;color:rgb(225 29 72 / var(--tw-text-opacity, 1))}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.underline{-webkit-text-decoration-line:underline;text-decoration-line:underline}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-200{transition-duration:200ms}.duration-300{transition-duration:300ms}.hover\:border-indigo-400:hover{--tw-border-opacity:1;border-color:rgb(129 140 248 / var(--tw-border-opacity, 1))}.hover\:bg-indigo-50:hover{--tw-bg-opacity:1;background-color:rgb(238 242 255 / var(--tw-bg-opacity, 1))}.hover\:bg-indigo-700:hover{--tw-bg-opacity:1;background-color:rgb(67 56 202 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-100:hover{--tw-bg-opacity:1;background-color:rgb(255 228 230 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-50:hover{--tw-bg-opacity:1;background-color:rgb(255 241 242 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-700:hover{--tw-bg-opacity:1;background-color:rgb(190 18 60 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-800:hover{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.hover\:text-rose-500:hover{--tw-text-opacity:1;color:rgb(244 63 94 / var(--tw-text-opacity, 1))}.hover\:text-slate-900:hover{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.hover\:shadow:hover{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-indigo-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(99 102 241 / var(--tw-ring-opacity, 1))}.group:hover .group-hover\:translate-x-1{--tw-translate-x:0.25rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.dark\:border-amber-900:is(.dark *){--tw-border-opacity:1;border-color:rgb(120 53 15 / var(--tw-border-opacity, 1))}.dark\:border-emerald-900:is(.dark *){--tw-border-opacity:1;border-color:rgb(6 78 59 / var(--tw-border-opacity, 1))}.dark\:border-indigo-700:is(.dark *){--tw-border-opacity:1;border-color:rgb(67 56 202 / var(--tw-border-opacity, 1))}.dark\:border-indigo-900:is(.dark *){--tw-border-opacity:1;border-color:rgb(49 46 129 / var(--tw-border-opacity, 1))}.dark\:border-rose-900:is(.dark *){--tw-border-opacity:1;border-color:rgb(136 19 55 / var(--tw-border-opacity, 1))}.dark\:border-slate-700:is(.dark *){--tw-border-opacity:1;border-color:rgb(51 65 85 / var(--tw-border-opacity, 1))}.dark\:border-slate-800:is(.dark *){--tw-border-opacity:1;border-color:rgb(30 41 59 / var(--tw-border-opacity, 1))}.dark\:bg-emerald-950\/50:is(.dark *){background-color:rgb(2 44 34 / 0.5)}.dark\:bg-indigo-700:is(.dark *){--tw-bg-opacity:1;background-color:rgb(67 56 202 / var(--tw-bg-opacity, 1))}.dark\:bg-indigo-950\/30:is(.dark *){background-color:rgb(30 27 75 / 0.3)}.dark\:bg-indigo-950\/40:is(.dark *){background-color:rgb(30 27 75 / 0.4)}.dark\:bg-indigo-950\/60:is(.dark *){background-color:rgb(30 27 75 / 0.6)}.dark\:bg-rose-950\/50:is(.dark *){background-color:rgb(76 5 25 / 0.5)}.dark\:bg-rose-950\/60:is(.dark *){background-color:rgb(76 5 25 / 0.6)}.dark\:bg-slate-800:is(.dark *){--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.dark\:bg-slate-800\/50:is(.dark *){background-color:rgb(30 41 59 / 0.5)}.dark\:bg-slate-900:is(.dark *){--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.dark\:bg-slate-900\/90:is(.dark *){background-color:rgb(15 23 42 / 0.9)}.dark\:bg-slate-950:is(.dark *){--tw-bg-opacity:1;background-color:rgb(2 6 23 / var(--tw-bg-opacity, 1))}.dark\:text-amber-400:is(.dark *){--tw-text-opacity:1;color:rgb(251 191 36 / var(--tw-text-opacity, 1))}.dark\:text-emerald-300:is(.dark *){--tw-text-opacity:1;color:rgb(110 231 183 / var(--tw-text-opacity, 1))}.dark\:text-emerald-400:is(.dark *){--tw-text-opacity:1;color:rgb(52 211 153 / var(--tw-text-opacity, 1))}.dark\:text-indigo-100:is(.dark *){--tw-text-opacity:1;color:rgb(224 231 255 / var(--tw-text-opacity, 1))}.dark\:text-indigo-200:is(.dark *){--tw-text-opacity:1;color:rgb(199 210 254 / var(--tw-text-opacity, 1))}.dark\:text-indigo-300:is(.dark *){--tw-text-opacity:1;color:rgb(165 180 252 / var(--tw-text-opacity, 1))}.dark\:text-indigo-400:is(.dark *){--tw-text-opacity:1;color:rgb(129 140 248 / var(--tw-text-opacity, 1))}.dark\:text-rose-300:is(.dark *){--tw-text-opacity:1;color:rgb(253 164 175 / var(--tw-text-opacity, 1))}.dark\:text-rose-400:is(.dark *){--tw-text-opacity:1;color:rgb(251 113 133 / var(--tw-text-opacity, 1))}.dark\:text-slate-100:is(.dark *){--tw-text-opacity:1;color:rgb(241 245 249 / var(--tw-text-opacity, 1))}.dark\:text-slate-200:is(.dark *){--tw-text-opacity:1;color:rgb(226 232 240 / var(--tw-text-opacity, 1))}.dark\:text-slate-300:is(.dark *){--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.dark\:text-slate-400:is(.dark *){--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.dark\:text-white:is(.dark *){--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.dark\:hover\:bg-indigo-600:hover:is(.dark *){--tw-bg-opacity:1;background-color:rgb(79 70 229 / var(--tw-bg-opacity, 1))}.dark\:hover\:bg-indigo-950\/60:hover:is(.dark *){background-color:rgb(30 27 75 / 0.6)}.dark\:hover\:bg-rose-900\/50:hover:is(.dark *){background-color:rgb(136 19 55 / 0.5)}.dark\:hover\:bg-rose-950\/50:hover:is(.dark *){background-color:rgb(76 5 25 / 0.5)}.dark\:hover\:bg-slate-700:hover:is(.dark *){--tw-bg-opacity:1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.dark\:hover\:bg-slate-800:hover:is(.dark *){--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.dark\:hover\:text-white:hover:is(.dark *){--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}@media (min-width: 640px){.sm\:inline{display:inline}.sm\:max-w-\[280px\]{max-width:280px}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-start{align-items:flex-start}.sm\:items-center{align-items:center}.sm\:p-6{padding:1.5rem}.sm\:p-8{padding:2rem}.sm\:py-8{padding-top:2rem;padding-bottom:2rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width: 768px){.md\:col-span-1{grid-column:span 1 / span 1}.md\:col-span-2{grid-column:span 2 / span 2}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:items-center{align-items:center}}@media (min-width: 1024px){.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.lg\:flex-row{flex-direction:row}.lg\:items-center{align-items:center}}</style></head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 min-h-screen flex flex-col transition-colors duration-200">
+
+  <!-- Header -->
+  <header class="bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 sticky top-0 z-30">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <!-- Brand -->
+      <div class="flex items-center gap-3 cursor-pointer" onclick="showView('home')">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-600 to-blue-500 text-white flex items-center justify-center font-extrabold text-lg shadow-sm shrink-0">
+          Г
+        </div>
+        <div>
+          <h1 class="font-bold text-slate-900 dark:text-white leading-tight text-base sm:text-lg">
+            География &amp; Геоэкономика
+          </h1>
+          <p class="text-xs text-slate-500 dark:text-slate-400">
+            ҰБТ Тест Платформасы • Барлық 1,450+ сұраққа арналған
+          </p>
+        </div>
+      </div>
+
+      <!-- Navigation & Dark Mode -->
+      <div class="flex items-center gap-2 flex-wrap">
+        <nav class="flex items-center gap-1 bg-slate-100 dark:bg-slate-800 p-1 rounded-xl overflow-x-auto">
+          <button id="nav-home" onclick="showView('home')" class="nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition whitespace-nowrap bg-white dark:bg-slate-900 text-indigo-700 dark:text-indigo-400 shadow-sm">
+            Тест таңдау
+          </button>
+          <button id="nav-import" onclick="showView('import')" class="nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium transition whitespace-nowrap text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white">
+            📥 Сұрақ жүктеу
+          </button>
+          <button id="nav-study" onclick="showView('study')" class="nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium transition whitespace-nowrap text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white">
+            База
+          </button>
+          <button id="nav-history" onclick="showView('history')" class="nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium transition whitespace-nowrap text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white">
+            Нәтижелер
+          </button>
+        </nav>
+
+        <button onclick="toggleDarkMode()" title="Түнгі/күндізгі режим" class="p-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition">
+          <span id="theme-icon">☀️</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 py-6 sm:py-8">
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 px-4 py-3 rounded-xl shadow-lg text-sm font-semibold text-white fade-in bg-emerald-600 hidden">Сәтті! Базада барлығы 1367 сұрақ сақталды.</div>
+
+    <!-- ================================================================
+         VIEW: HOME / TOPIC SELECTOR
+    ================================================================ -->
+    <section id="view-home" class="fade-in space-y-6">
+      <!-- Hero Banner -->
+      <div class="bg-gradient-to-r from-indigo-600 via-blue-600 to-sky-500 rounded-2xl p-6 sm:p-8 text-white shadow-md">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-5">
+          <div class="space-y-2 max-w-2xl">
+            <span class="inline-flex items-center gap-1.5 bg-white/20 text-white text-xs font-semibold px-3 py-1 rounded-full">
+              ✨ Smart Import • localStorage
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">
+              Бөлімді таңдап, өз деңгейіңді тексер!
+            </h2>
+            <p class="text-indigo-100 text-sm sm:text-base">
+              Word құжатыңыздағы (<b class="text-white">5 тарау толыктай.docx</b>) барлық 1 450+ сұрақты
+              <button onclick="showView('import')" class="underline font-bold hover:text-white">«Сұрақ жүктеу»</button>
+              бөліміне қойып, автоматты түрде тестке айналдырыңыз.
+            </p>
+          </div>
+          <div class="flex items-center gap-3 shrink-0">
+            <div class="bg-white/15 backdrop-blur-sm rounded-2xl p-4 text-center min-w-[130px]">
+              <div id="home-total-q" class="text-3xl font-extrabold">1367</div>
+              <div class="text-xs text-indigo-100 font-medium mt-0.5">Барлық сұрақтар</div>
+            </div>
+            <div class="bg-white/15 backdrop-blur-sm rounded-2xl p-4 text-center min-w-[110px]">
+              <div id="home-total-topics" class="text-3xl font-extrabold">35</div>
+              <div class="text-xs text-indigo-100 font-medium mt-0.5">Тақырып</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Test Configuration Panel -->
+      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm space-y-4">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div>
+            <h3 class="font-bold text-slate-900 dark:text-white text-base">Тест баптаулары</h3>
+            <p class="text-xs text-slate-500 dark:text-slate-400">Бір тесттегі сұрақ санын және араластыру параметрлерін таңдаңыз:</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2" id="length-selector">
+            <button data-len="10" class="len-btn px-3.5 py-2 rounded-xl text-sm font-semibold border border-slate-200 dark:border-slate-700 hover:border-indigo-400 text-slate-700 dark:text-slate-300 transition">10</button>
+            <button data-len="20" class="len-btn px-3.5 py-2 rounded-xl text-sm font-semibold border border-indigo-600 bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 transition">20</button>
+            <button data-len="30" class="len-btn px-3.5 py-2 rounded-xl text-sm font-semibold border border-slate-200 dark:border-slate-700 hover:border-indigo-400 text-slate-700 dark:text-slate-300 transition">30</button>
+            <button data-len="50" class="len-btn px-3.5 py-2 rounded-xl text-sm font-semibold border border-slate-200 dark:border-slate-700 hover:border-indigo-400 text-slate-700 dark:text-slate-300 transition">50</button>
+            <button data-len="ALL" class="len-btn px-3.5 py-2 rounded-xl text-sm font-semibold border border-slate-200 dark:border-slate-700 hover:border-indigo-400 text-slate-700 dark:text-slate-300 transition">Барлығы</button>
+          </div>
+        </div>
+
+        <div class="pt-3 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-5 text-sm">
+          <label class="inline-flex items-center gap-2 cursor-pointer select-none">
+            <input id="opt-shuffle-q" type="checkbox" checked="" class="w-4 h-4 rounded text-indigo-600 focus:ring-indigo-500">
+            <span class="text-slate-700 dark:text-slate-300 font-medium">Сұрақтарды араластыру</span>
+          </label>
+          <label class="inline-flex items-center gap-2 cursor-pointer select-none">
+            <input id="opt-shuffle-a" type="checkbox" checked="" class="w-4 h-4 rounded text-indigo-600 focus:ring-indigo-500">
+            <span class="text-slate-700 dark:text-slate-300 font-medium">Жауап нұсқаларын араластыру</span>
+          </label>
+          <button onclick="showView('import')" class="ml-auto text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">
+            + Жаңа сұрақтар қосу / Импорт
+          </button>
+        </div>
+      </div>
+
+      <!-- Mixed & Major Section Quick Buttons -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <button onclick="startQuiz('ALL', 'Аралас тест (Барлық бөлімдер)')" class="md:col-span-1 text-left bg-slate-900 dark:bg-indigo-700 hover:bg-slate-800 dark:hover:bg-indigo-600 text-white rounded-2xl p-5 shadow-sm transition flex flex-col justify-between gap-3 group">
+          <div>
+            <span class="text-xs font-bold text-amber-300 uppercase tracking-wider">Ұсынылады</span>
+            <div class="text-lg font-extrabold mt-1">Аралас тест</div>
+            <p class="text-xs text-slate-300 dark:text-indigo-100 mt-1">Барлық бөлімдерден кездейсоқ таңдау</p>
+          </div>
+          <div class="flex items-center justify-between text-xs font-semibold">
+            <span id="count-all-badge" class="bg-white/15 px-2.5 py-1 rounded-lg">1367 сұрақ</span>
+            <span class="group-hover:translate-x-1 transition">Бастау →</span>
+          </div>
+        </button>
+
+        <div id="major-sections-grid" class="md:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <button onclick="startQuiz('SECTION::VII БӨЛІМ. ЭКОНОМИКАЛЫҚ ГЕОГРАФИЯ', 'VII БӨЛІМ. ЭКОНОМИКАЛЫҚ ГЕОГРАФИЯ')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm transition flex flex-col justify-between gap-3 group">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold text-indigo-600 dark:text-indigo-400 uppercase tracking-wider">Негізгі бөлім</span>
+                
+              </div>
+              <div class="font-bold text-slate-900 dark:text-white text-base mt-1 leading-snug">VII БӨЛІМ. ЭКОНОМИКАЛЫҚ ГЕОГРАФИЯ</div>
+            </div>
+            <div class="flex items-center justify-between text-xs font-semibold text-slate-500 dark:text-slate-400">
+              <span>691 сұрақ</span>
+              <span class="text-indigo-600 dark:text-indigo-400 group-hover:translate-x-1 transition">Бастау →</span>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('SECTION::VIII БӨЛІМ. ГЕОЭКОНОМИКА', 'VIII БӨЛІМ. ГЕОЭКОНОМИКА')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm transition flex flex-col justify-between gap-3 group">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold text-indigo-600 dark:text-indigo-400 uppercase tracking-wider">Негізгі бөлім</span>
+                
+              </div>
+              <div class="font-bold text-slate-900 dark:text-white text-base mt-1 leading-snug">VIII БӨЛІМ. ГЕОЭКОНОМИКА</div>
+            </div>
+            <div class="flex items-center justify-between text-xs font-semibold text-slate-500 dark:text-slate-400">
+              <span>676 сұрақ</span>
+              <span class="text-indigo-600 dark:text-indigo-400 group-hover:translate-x-1 transition">Бастау →</span>
+            </div>
+          </button>
+        </div>
+      </div>
+
+      <!-- Subtopic Cards -->
+      <div class="space-y-3">
+        <div class="flex items-center justify-between gap-2">
+          <h3 class="font-bold text-slate-900 dark:text-white text-lg">Тақырыптар бойынша тест</h3>
+          <span id="topics-count-label" class="text-xs text-slate-500 dark:text-slate-400">Барлығы 35 тақырып</span>
+        </div>
+        <div id="topics-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <button onclick="startQuiz('TOPIC::Қазақстанның шаруашылығы', 'Қазақстанның шаруашылығы')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                59 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Қазақстанның шаруашылығы</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VII БӨЛІМ. ЭКОНОМИКАЛЫҚ ГЕОГРАФИЯ</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Қазақстанның металлургия кешені', 'Қазақстанның металлургия кешені')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                88 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Қазақстанның металлургия кешені</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VII БӨЛІМ. ЭКОНОМИКАЛЫҚ ГЕОГРАФИЯ</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Қазақстанның отын-энергетика кешені', 'Қазақстанның отын-энергетика кешені')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                90 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Қазақстанның отын-энергетика кешені</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VII БӨЛІМ. ЭКОНОМИКАЛЫҚ ГЕОГРАФИЯ</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Қазақстанның машина жасау кешені', 'Қазақстанның машина жасау кешені')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                82 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Қазақстанның машина жасау кешені</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VII БӨЛІМ. ЭКОНОМИКАЛЫҚ ГЕОГРАФИЯ</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Қазақстанның химия өнеркәсібі', 'Қазақстанның химия өнеркәсібі')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                60 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Қазақстанның химия өнеркәсібі</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VII БӨЛІМ. ЭКОНОМИКАЛЫҚ ГЕОГРАФИЯ</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Қазақстанның ағаш өңдеу және құрылыс өнеркәсібі', 'Қазақстанның ағаш өңдеу және құрылыс өнеркәсібі')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                78 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Қазақстанның ағаш өңдеу және құрылыс өнеркәсібі</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VII БӨЛІМ. ЭКОНОМИКАЛЫҚ ГЕОГРАФИЯ</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Қазақстанның ауылшаруашылығы', 'Қазақстанның ауылшаруашылығы')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                77 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Қазақстанның ауылшаруашылығы</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VII БӨЛІМ. ЭКОНОМИКАЛЫҚ ГЕОГРАФИЯ</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Қазақстанның экономикалық аудандары', 'Қазақстанның экономикалық аудандары')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                31 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Қазақстанның экономикалық аудандары</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VII БӨЛІМ. ЭКОНОМИКАЛЫҚ ГЕОГРАФИЯ</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Шығыс Қазақстан экономикалық ауданы', 'Шығыс Қазақстан экономикалық ауданы')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                24 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Шығыс Қазақстан экономикалық ауданы</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VII БӨЛІМ. ЭКОНОМИКАЛЫҚ ГЕОГРАФИЯ</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Орталық Қазақстан экономикалық ауданы', 'Орталық Қазақстан экономикалық ауданы')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                27 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Орталық Қазақстан экономикалық ауданы</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VII БӨЛІМ. ЭКОНОМИКАЛЫҚ ГЕОГРАФИЯ</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Солтүстік Қазақстан экономикалық ауданы', 'Солтүстік Қазақстан экономикалық ауданы')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                26 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Солтүстік Қазақстан экономикалық ауданы</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VII БӨЛІМ. ЭКОНОМИКАЛЫҚ ГЕОГРАФИЯ</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Батыс Қазақстан экономикалық ауданы', 'Батыс Қазақстан экономикалық ауданы')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                26 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Батыс Қазақстан экономикалық ауданы</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VII БӨЛІМ. ЭКОНОМИКАЛЫҚ ГЕОГРАФИЯ</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Оңтүстік Қазақстан экономикалық ауданы', 'Оңтүстік Қазақстан экономикалық ауданы')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                23 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Оңтүстік Қазақстан экономикалық ауданы</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VII БӨЛІМ. ЭКОНОМИКАЛЫҚ ГЕОГРАФИЯ</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Геоэкономиканың зерттеу пәні мен өзектілігі', 'Геоэкономиканың зерттеу пәні мен өзектілігі')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                30 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Геоэкономиканың зерттеу пәні мен өзектілігі</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VIII БӨЛІМ. ГЕОЭКОНОМИКА</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Елдер мен аймақтардың экономикалық дамуындағы географиялық кеңістіктің рөлі', 'Елдер мен аймақтардың экономикалық дамуындағы географиялық кеңістіктің рөлі')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                19 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Елдер мен аймақтардың экономикалық дамуындағы географиялық кеңістіктің рөлі</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VIII БӨЛІМ. ГЕОЭКОНОМИКА</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Шаруашылықты ұйымдастырудың аумақтық факторлары', 'Шаруашылықты ұйымдастырудың аумақтық факторлары')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                35 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Шаруашылықты ұйымдастырудың аумақтық факторлары</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VIII БӨЛІМ. ГЕОЭКОНОМИКА</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Дүниежүзілік шаруашылық құрылымы', 'Дүниежүзілік шаруашылық құрылымы')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                35 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Дүниежүзілік шаруашылық құрылымы</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VIII БӨЛІМ. ГЕОЭКОНОМИКА</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Дүниежүзілік шаруашылықтың аумақтық модельдері', 'Дүниежүзілік шаруашылықтың аумақтық модельдері')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                59 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Дүниежүзілік шаруашылықтың аумақтық модельдері</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VIII БӨЛІМ. ГЕОЭКОНОМИКА</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Дүниежүзі елдерінің экономикалық даму көрсеткіштері', 'Дүниежүзі елдерінің экономикалық даму көрсеткіштері')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                24 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Дүниежүзі елдерінің экономикалық даму көрсеткіштері</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VIII БӨЛІМ. ГЕОЭКОНОМИКА</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Дамыған елдер', 'Дамыған елдер')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                59 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Дамыған елдер</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VIII БӨЛІМ. ГЕОЭКОНОМИКА</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Өтпелі экономикалық елдері', 'Өтпелі экономикалық елдері')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                31 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Өтпелі экономикалық елдері</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VIII БӨЛІМ. ГЕОЭКОНОМИКА</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Дамушы елдер', 'Дамушы елдер')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                40 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Дамушы елдер</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VIII БӨЛІМ. ГЕОЭКОНОМИКА</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Қазақстан Республикасының экономикалық даму стратегиясының мақсатты көрсеткіштері', 'Қазақстан Республикасының экономикалық даму стратегиясының мақсатты көрсеткіштері')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                14 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Қазақстан Республикасының экономикалық даму стратегиясының мақсатты көрсеткіштері</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VIII БӨЛІМ. ГЕОЭКОНОМИКА</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Қазақстан экономикасының салалық құрылымы', 'Қазақстан экономикасының салалық құрылымы')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                30 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Қазақстан экономикасының салалық құрылымы</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VIII БӨЛІМ. ГЕОЭКОНОМИКА</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Қазақстан аймақтарының экономикасы', 'Қазақстан аймақтарының экономикасы')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                28 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Қазақстан аймақтарының экономикасы</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VIII БӨЛІМ. ГЕОЭКОНОМИКА</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Экономикалық-географиялық аудандастырудың теориясы мен практикасы', 'Экономикалық-географиялық аудандастырудың теориясы мен практикасы')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                30 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Экономикалық-географиялық аудандастырудың теориясы мен практикасы</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VIII БӨЛІМ. ГЕОЭКОНОМИКА</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Инвестициялық тартымдылық – Қазақстан экономикасының даму механизмі', 'Инвестициялық тартымдылық – Қазақстан экономикасының даму механизмі')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                20 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Инвестициялық тартымдылық – Қазақстан экономикасының даму механизмі</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VIII БӨЛІМ. ГЕОЭКОНОМИКА</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Қазақстан аймақтарының экономикалық дамуын теңестіру', 'Қазақстан аймақтарының экономикалық дамуын теңестіру')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                20 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Қазақстан аймақтарының экономикалық дамуын теңестіру</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VIII БӨЛІМ. ГЕОЭКОНОМИКА</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Мамандану және әртараптандыру', 'Мамандану және әртараптандыру')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                50 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Мамандану және әртараптандыру</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VIII БӨЛІМ. ГЕОЭКОНОМИКА</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Қосылған құны жоғары тауарлар мен қызметтер өндірісі', 'Қосылған құны жоғары тауарлар мен қызметтер өндірісі')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                13 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Қосылған құны жоғары тауарлар мен қызметтер өндірісі</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VIII БӨЛІМ. ГЕОЭКОНОМИКА</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Кб = Өқ + Кп; Сб = Өқ + Кп + Аа; Бсб = Сб + ҚҚС + Өш + Үб,', 'Кб = Өқ + Кп; Сб = Өқ + Кп + Аа; Бсб = Сб + ҚҚС + Өш + Үб,')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                16 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Кб = Өқ + Кп; Сб = Өқ + Кп + Аа; Бсб = Сб + ҚҚС + Өш + Үб,</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VIII БӨЛІМ. ГЕОЭКОНОМИКА</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Қазақстанның арнайы экономикалық аймақтары мен технопарктері', 'Қазақстанның арнайы экономикалық аймақтары мен технопарктері')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                30 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Қазақстанның арнайы экономикалық аймақтары мен технопарктері</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VIII БӨЛІМ. ГЕОЭКОНОМИКА</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Қазақстанның кластерлік бастамалары', 'Қазақстанның кластерлік бастамалары')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                29 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Қазақстанның кластерлік бастамалары</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VIII БӨЛІМ. ГЕОЭКОНОМИКА</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Импортты алмастыру', 'Импортты алмастыру')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                20 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Импортты алмастыру</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VIII БӨЛІМ. ГЕОЭКОНОМИКА</div>
+            </div>
+          </button>
+        
+          <button onclick="startQuiz('TOPIC::Бренд-менеджмент', 'Бренд-менеджмент')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                44 сұрақ
+              </span>
+              <span class="text-xs text-slate-400">Жаңа</span>
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">Бренд-менеджмент</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">VIII БӨЛІМ. ГЕОЭКОНОМИКА</div>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         VIEW: SMART BULK IMPORTER
+    ================================================================ -->
+    <section id="view-import" class="fade-in space-y-6 hidden">
+      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
+          <div class="space-y-1">
+            <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white">📥 Сұрақтар жүктеу (Smart Import)</h2>
+            <p class="text-sm text-slate-500 dark:text-slate-400">
+              <b>5 тарау толыктай.docx</b> файлынан барлық мәтінді көшіріп (<kbd class="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-xs">Ctrl+A</kbd> → <kbd class="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-xs">Ctrl+C</kbd>) төменге қойыңыз немесе <b>.txt</b> файл жүктеңіз.
+            </p>
+          </div>
+          <button onclick="resetToDefaultDB()" class="shrink-0 px-3.5 py-2 rounded-xl text-xs font-semibold text-rose-600 dark:text-rose-400 bg-rose-50 dark:bg-rose-950/50 hover:bg-rose-100 dark:hover:bg-rose-900/50 border border-rose-200 dark:border-rose-900 transition">
+            Базаны тазалау / Әдепкіге қайтару
+          </button>
+        </div>
+
+        <!-- File Upload Dropzone -->
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+          <label class="flex-1 flex items-center justify-center gap-2 px-4 py-3 rounded-xl border-2 border-dashed border-indigo-300 dark:border-indigo-700 bg-indigo-50/50 dark:bg-indigo-950/30 hover:bg-indigo-50 dark:hover:bg-indigo-950/60 cursor-pointer transition text-sm font-semibold text-indigo-700 dark:text-indigo-300">
+            <span>📄 .txt файл таңдап жүктеу</span>
+            <input id="import-file-input" type="file" accept=".txt,.csv" class="hidden" onchange="handleFileUpload(event)">
+          </label>
+          <label class="inline-flex items-center gap-2 px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm cursor-pointer select-none">
+            <input id="import-dedupe" type="checkbox" checked="" onchange="previewImport()" class="w-4 h-4 rounded text-indigo-600 focus:ring-indigo-500">
+            <span class="font-medium text-slate-700 dark:text-slate-300">Қайталанатындарды өткізіп жіберу</span>
+          </label>
+        </div>
+
+        <!-- Textarea -->
+        <div class="space-y-2">
+          <div class="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
+            <span>Мәтінді осында қойыңыз (үлгі: <code>1. Сұрақ: жауап</code> немесе <code>Сұрақ: жауап</code>)</span>
+            <button onclick="document.getElementById('import-textarea').value=''; previewImport();" class="hover:text-rose-500 transition">Тазарту</button>
+          </div>
+          <textarea id="import-textarea" rows="10" oninput="previewImport()" placeholder="VII БӨЛІМ. ЭКОНОМИКАЛЫҚ ГЕОГРАФИЯ
+Қазақстанның шаруашылығы
+1. Қазақстан шаруашылығының басты саласы: өнеркәсіп
+2. Ең арзан энергияны беретін стансалар: су электростанциялары
+..." class="w-full p-4 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-100 text-sm font-mono focus:outline-none focus:ring-2 focus:ring-indigo-500 transition"></textarea>
+        </div>
+
+        <!-- Live Preview Summary -->
+        <div id="import-preview" class="rounded-xl border border-indigo-200 dark:border-indigo-900 bg-indigo-50/70 dark:bg-indigo-950/40 p-4 space-y-2">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="font-bold text-indigo-900 dark:text-indigo-200 text-sm">Алдын ала талдау (Preview)</div>
+            <div class="flex flex-wrap gap-2 text-xs font-bold">
+              <span class="bg-white dark:bg-slate-900 text-emerald-700 dark:text-emerald-400 px-2.5 py-1 rounded-lg border border-emerald-200 dark:border-emerald-900">
+                Сұрақ: <span id="prev-q-count">1367</span>
+              </span>
+              <span class="bg-white dark:bg-slate-900 text-indigo-700 dark:text-indigo-400 px-2.5 py-1 rounded-lg border border-indigo-200 dark:border-indigo-900">
+                Тақырып: <span id="prev-t-count">35</span>
+              </span>
+              <span class="bg-white dark:bg-slate-900 text-amber-700 dark:text-amber-400 px-2.5 py-1 rounded-lg border border-amber-200 dark:border-amber-900">
+                Қайталанған/өткізілді: <span id="prev-dup-count">46</span>
+              </span>
+            </div>
+          </div>
+          <div id="prev-topics-list" class="flex flex-wrap gap-1.5 pt-1 text-xs text-slate-600 dark:text-slate-300"><span class="bg-white/80 dark:bg-slate-900 px-2 py-0.5 rounded-md border border-slate-200 dark:border-slate-700">Қазақстанның шаруашылығы</span><span class="bg-white/80 dark:bg-slate-900 px-2 py-0.5 rounded-md border border-slate-200 dark:border-slate-700">Қазақстанның металлургия кешені</span><span class="bg-white/80 dark:bg-slate-900 px-2 py-0.5 rounded-md border border-slate-200 dark:border-slate-700">Қазақстанның отын-энергетика кешені</span><span class="bg-white/80 dark:bg-slate-900 px-2 py-0.5 rounded-md border border-slate-200 dark:border-slate-700">Қазақстанның машина жасау кешені</span><span class="bg-white/80 dark:bg-slate-900 px-2 py-0.5 rounded-md border border-slate-200 dark:border-slate-700">Қазақстанның химия өнеркәсібі</span><span class="bg-white/80 dark:bg-slate-900 px-2 py-0.5 rounded-md border border-slate-200 dark:border-slate-700">Қазақстанның ағаш өңдеу және құрылыс өнеркәсібі</span><span class="bg-white/80 dark:bg-slate-900 px-2 py-0.5 rounded-md border border-slate-200 dark:border-slate-700">Қазақстанның ауылшаруашылығы</span><span class="bg-white/80 dark:bg-slate-900 px-2 py-0.5 rounded-md border border-slate-200 dark:border-slate-700">Қазақстанның экономикалық аудандары</span><span class="bg-white/80 dark:bg-slate-900 px-2 py-0.5 rounded-md border border-slate-200 dark:border-slate-700">Шығыс Қазақстан экономикалық ауданы</span><span class="bg-white/80 dark:bg-slate-900 px-2 py-0.5 rounded-md border border-slate-200 dark:border-slate-700">Орталық Қазақстан экономикалық ауданы</span><span class="bg-white/80 dark:bg-slate-900 px-2 py-0.5 rounded-md border border-slate-200 dark:border-slate-700">Солтүстік Қазақстан экономикалық ауданы</span><span class="bg-white/80 dark:bg-slate-900 px-2 py-0.5 rounded-md border border-slate-200 dark:border-slate-700">Батыс Қазақстан экономикалық ауданы</span><span class="px-2 py-0.5 text-slate-500">+ тағы 23 тақырып</span></div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="flex flex-wrap items-center gap-3 pt-1">
+          <button onclick="saveImportedQuestions('replace')" class="px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm shadow-sm transition">
+            Құжатты талдап, қосу (Жаңарту)
+          </button>
+          <button onclick="saveImportedQuestions('append')" class="px-5 py-3 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 font-semibold text-sm transition">
+            Қолданыстағы базаға қосып жазу
+          </button>
+        </div>
+
+        <!-- How parser works note -->
+        <div class="text-xs text-slate-500 dark:text-slate-400 bg-slate-50 dark:bg-slate-800/50 rounded-xl p-4 space-y-1">
+          <p class="font-bold text-slate-700 dark:text-slate-300">Талдаушы (Parser) қалай жұмыс істейді?</p>
+          <ul class="list-disc pl-5 space-y-0.5">
+            <li><code>VII БӨЛІМ...</code>, <code>VIII БӨЛІМ...</code> сияқты жолдарды негізгі бөлім ретінде таниды.</li>
+            <li>Қос нүктесі (<code>:</code>) жоқ қысқа жолдарды тақырып (подтема) ретінде бөледі.</li>
+            <li><code>1. Сұрақ: жауап</code> және нөмірленбеген <code>Сұрақ: жауап</code> жолдарын алғашқы қос нүктеден бөледі.</li>
+            <li>Барлық жүктелген сұрақтар браузердің <code>localStorage</code> жадында сақталады — бетті жапсаңыз да өшпейді.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         VIEW: QUIZ ENGINE
+    ================================================================ -->
+    <section id="view-quiz" class="hidden fade-in max-w-3xl mx-auto space-y-5">
+      <!-- Top Bar -->
+      <div class="flex items-center justify-between gap-2">
+        <button onclick="confirmExitQuiz()" class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white flex items-center gap-1.5 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 px-3 py-1.5 rounded-xl transition">
+          ← Шығу
+        </button>
+        <div id="quiz-topic-label" class="text-xs sm:text-sm font-semibold text-indigo-700 dark:text-indigo-300 bg-indigo-50 dark:bg-indigo-950/60 px-3 py-1.5 rounded-xl truncate max-w-[55%]">
+          Тақырып
+        </div>
+        <div id="quiz-timer" class="text-sm font-mono font-semibold text-slate-600 dark:text-slate-300 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 px-3 py-1.5 rounded-xl">
+          00:00
+        </div>
+      </div>
+
+      <!-- Progress -->
+      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 shadow-sm space-y-2">
+        <div class="flex items-center justify-between text-xs font-semibold text-slate-600 dark:text-slate-400">
+          <span id="quiz-progress-text">1 / 20 сұрақ</span>
+          <span class="flex items-center gap-3">
+            <span class="text-emerald-600 dark:text-emerald-400">Дұрыс: <b id="quiz-correct-count">0</b></span>
+            <span class="text-rose-600 dark:text-rose-400">Қате: <b id="quiz-wrong-count">0</b></span>
+          </span>
+        </div>
+        <div class="w-full h-2.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+          <div id="quiz-progress-bar" class="h-full bg-indigo-600 transition-all duration-300" style="width: 5%"></div>
+        </div>
+      </div>
+
+      <!-- Question Card -->
+      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-sm space-y-6">
+        <div class="space-y-2">
+          <div id="quiz-q-section" class="text-xs font-semibold text-indigo-600 dark:text-indigo-400 uppercase tracking-wider"></div>
+          <h2 id="quiz-question-text" class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white leading-snug">
+            Сұрақ...
+          </h2>
+        </div>
+
+        <div id="quiz-options" class="grid grid-cols-1 gap-3"></div>
+
+        <div id="quiz-feedback" class="hidden rounded-xl p-4 text-sm font-medium"></div>
+
+        <div class="flex items-center justify-between pt-3 border-t border-slate-100 dark:border-slate-800">
+          <span class="text-xs text-slate-400 hidden sm:inline">Пернетақта: 1–4 жауап • Enter келесі</span>
+          <button id="btn-next-q" onclick="nextQuestion()" disabled="" class="ml-auto px-6 py-2.5 rounded-xl font-semibold text-sm transition bg-slate-200 dark:bg-slate-800 text-slate-400 cursor-not-allowed">
+            Келесі сұрақ →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         VIEW: RESULTS
+    ================================================================ -->
+    <section id="view-results" class="hidden fade-in max-w-3xl mx-auto space-y-6">
+      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-sm text-center space-y-4">
+        <div id="res-badge" class="inline-block px-4 py-1.5 rounded-full text-sm font-bold"></div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">Тест аяқталды!</h2>
+        <p id="res-topic" class="text-slate-500 dark:text-slate-400 text-sm"></p>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
+          <div class="bg-slate-50 dark:bg-slate-800 rounded-xl p-3 border border-slate-100 dark:border-slate-700">
+            <div id="res-percent" class="text-2xl font-extrabold text-indigo-600 dark:text-indigo-400">0%</div>
+            <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Нәтиже</div>
+          </div>
+          <div class="bg-emerald-50 dark:bg-emerald-950/50 rounded-xl p-3 border border-emerald-100 dark:border-emerald-900">
+            <div id="res-correct" class="text-2xl font-extrabold text-emerald-600 dark:text-emerald-400">0</div>
+            <div class="text-xs text-emerald-700 dark:text-emerald-300 mt-0.5">Дұрыс</div>
+          </div>
+          <div class="bg-rose-50 dark:bg-rose-950/50 rounded-xl p-3 border border-rose-100 dark:border-rose-900">
+            <div id="res-wrong" class="text-2xl font-extrabold text-rose-600 dark:text-rose-400">0</div>
+            <div class="text-xs text-rose-700 dark:text-rose-300 mt-0.5">Қате</div>
+          </div>
+          <div class="bg-slate-50 dark:bg-slate-800 rounded-xl p-3 border border-slate-100 dark:border-slate-700">
+            <div id="res-time" class="text-2xl font-extrabold text-slate-700 dark:text-slate-200">00:00</div>
+            <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Уақыт</div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-center gap-3 pt-4">
+          <button id="btn-retry-wrong" onclick="retryWrongAnswers()" class="hidden px-5 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-semibold text-sm transition shadow-sm">
+            Қателерді қайта тапсыру
+          </button>
+          <button onclick="restartSameQuiz()" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm transition shadow-sm">
+            Қайта тапсыру
+          </button>
+          <button onclick="showView('home')" class="px-5 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-semibold text-sm transition">
+            Басты бетке
+          </button>
+        </div>
+      </div>
+
+      <!-- Review -->
+      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 sm:p-6 shadow-sm space-y-4">
+        <div class="flex items-center justify-between gap-2">
+          <h3 class="font-bold text-slate-900 dark:text-white text-lg">Жауаптарды талдау</h3>
+          <div class="flex gap-1.5">
+            <button onclick="renderReview('all')" class="text-xs font-semibold px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200">Барлығы</button>
+            <button onclick="renderReview('wrong')" class="text-xs font-semibold px-3 py-1 rounded-lg bg-rose-50 dark:bg-rose-950/60 hover:bg-rose-100 text-rose-700 dark:text-rose-300">Тек қателер</button>
+          </div>
+        </div>
+        <div id="review-list" class="space-y-3"></div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         VIEW: STUDY DATABASE
+    ================================================================ -->
+    <section id="view-study" class="hidden fade-in space-y-5">
+      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm space-y-4">
+        <div>
+          <h2 class="text-xl font-bold text-slate-900 dark:text-white">Сұрақтар базасы</h2>
+          <p class="text-sm text-slate-500 dark:text-slate-400">Жүктелген барлық сұрақтарды іздеп, тақырып бойынша қайталаңыз.</p>
+        </div>
+        <div class="flex flex-col sm:flex-row gap-3">
+          <input id="study-search" type="text" placeholder="Іздеу (мысалы: Теміртау, Қаратау, ЖІӨ, Apple...)" oninput="renderStudyList()" class="flex-1 px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500">
+          <select id="study-topic-filter" onchange="renderStudyList()" class="px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 max-w-full sm:max-w-[280px]">
+            <option value="ALL">Барлық тақырыптар</option>
+          </select>
+        </div>
+        <div id="study-count" class="text-xs text-slate-500 dark:text-slate-400 font-medium"></div>
+      </div>
+      <div id="study-list" class="grid grid-cols-1 gap-3"></div>
+      <div id="study-load-more-wrap" class="hidden text-center pt-2">
+        <button onclick="studyRenderLimit += 100; renderStudyList();" class="px-5 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm font-semibold hover:border-indigo-400 transition">
+          Тағы 100 сұрақ көрсету
+        </button>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         VIEW: HISTORY
+    ================================================================ -->
+    <section id="view-history" class="hidden fade-in space-y-5">
+      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm flex items-center justify-between gap-4">
+        <div>
+          <h2 class="text-xl font-bold text-slate-900 dark:text-white">Нәтижелер тарихы</h2>
+          <p class="text-sm text-slate-500 dark:text-slate-400">Соңғы тапсырған тесттер браузер жадында сақталады.</p>
+        </div>
+        <button onclick="clearHistory()" class="text-xs font-semibold text-rose-600 dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/50 px-3 py-2 rounded-xl border border-rose-200 dark:border-rose-900 transition">
+          Тарихты тазалау
+        </button>
+      </div>
+      <div id="history-list" class="space-y-3"></div>
+    </section>
+  </main>
+
+  <!-- Custom Modal -->
+  <div id="modal-overlay" class="hidden fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-sm w-full p-6 shadow-xl space-y-4">
+      <h3 id="modal-title" class="text-lg font-bold text-slate-900 dark:text-white"></h3>
+      <p id="modal-body" class="text-sm text-slate-600 dark:text-slate-300"></p>
+      <div class="flex justify-end gap-2 pt-2">
+        <button onclick="closeModal()" class="px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">Болдырмау</button>
+        <button id="modal-confirm" class="px-4 py-2 rounded-xl text-sm font-semibold bg-indigo-600 text-white hover:bg-indigo-700">Растау</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 mt-10">
+    <div class="max-w-6xl mx-auto px-4 py-4 text-center text-xs text-slate-500 dark:text-slate-400">
+      География &amp; Геоэкономика Тест Платформасы • Барлық сұрақтар мен нәтижелер локалды түрде (localStorage) сақталады
+    </div>
+  </footer>
+
+  <script>
+    // =========================================================================
+    // 1. DEFAULT STARTER SAMPLE (~22 questions across VII & VIII sections)
+    // =========================================================================
+    const DEFAULT_QUESTIONS = [
+      { section: "VII БӨЛІМ. ЭКОНОМИКАЛЫҚ ГЕОГРАФИЯ", topic: "Қазақстанның шаруашылығы", q: "Қазақстан шаруашылығының басты саласы", a: "өнеркәсіп" },
+      { section: "VII БӨЛІМ. ЭКОНОМИКАЛЫҚ ГЕОГРАФИЯ", topic: "Қазақстанның шаруашылығы", q: "Органикалық отындармен (көмір, газ, мазут) істейтін стансалар", a: "жылу электростанциялары" },
+      { section: "VII БӨЛІМ. ЭКОНОМИКАЛЫҚ ГЕОГРАФИЯ", topic: "Қазақстанның шаруашылығы", q: "Ең арзан энергияны беретін стансалар", a: "су электростанциялары" },
+      { section: "VII БӨЛІМ. ЭКОНОМИКАЛЫҚ ГЕОГРАФИЯ", topic: "Қазақстанның шаруашылығы", q: "Ертіс өзені бойындағы су электростанциялары", a: "Шүлбі, Бұқтырма, Өскемен" },
+      { section: "VII БӨЛІМ. ЭКОНОМИКАЛЫҚ ГЕОГРАФИЯ", topic: "Қазақстанның шаруашылығы", q: "Іле өзені бойындағы су электростанциясы", a: "Қапшағай" },
+      { section: "VII БӨЛІМ. ЭКОНОМИКАЛЫҚ ГЕОГРАФИЯ", topic: "Қазақстанның шаруашылығы", q: "Сырдария өзені бойындағы су электростанциясы", a: "Шардара" },
+      { section: "VII БӨЛІМ. ЭКОНОМИКАЛЫҚ ГЕОГРАФИЯ", topic: "Қазақстанның металлургия кешені", q: "Толық циклді металлургия комбинаты орналасқан қала", a: "Теміртау" },
+      { section: "VII БӨЛІМ. ЭКОНОМИКАЛЫҚ ГЕОГРАФИЯ", topic: "Қазақстанның металлургия кешені", q: "Қазақстандағы ферроқорытпа зауыттары орналасқан қалалар", a: "Ақтөбе, Ақсу, Тараз" },
+      { section: "VII БӨЛІМ. ЭКОНОМИКАЛЫҚ ГЕОГРАФИЯ", topic: "Қазақстанның металлургия кешені", q: "Ең ірі қорғасын-мырыш комбинаты орналасқан қала", a: "Өскемен" },
+      { section: "VII БӨЛІМ. ЭКОНОМИКАЛЫҚ ГЕОГРАФИЯ", topic: "Қазақстанның отын-энергетика кешені", q: "1911 жылы ашылған мұнай кен орны", a: "Доссор" },
+      { section: "VII БӨЛІМ. ЭКОНОМИКАЛЫҚ ГЕОГРАФИЯ", topic: "Қазақстанның отын-энергетика кешені", q: "Өзіндік құны ең арзан көмір алабы", a: "Екібастұз" },
+      { section: "VII БӨЛІМ. ЭКОНОМИКАЛЫҚ ГЕОГРАФИЯ", topic: "Қазақстанның машина жасау кешені", q: "Қазақстандық автомобиль жасаудың басты орталығы", a: "Өскемен қаласы" },
+      { section: "VII БӨЛІМ. ЭКОНОМИКАЛЫҚ ГЕОГРАФИЯ", topic: "Қазақстанның химия өнеркәсібі", q: "Қаратау алабындағы фосфорит өндірісінің басты орталығы", a: "Тараз" },
+      { section: "VII БӨЛІМ. ЭКОНОМИКАЛЫҚ ГЕОГРАФИЯ", topic: "Қазақстанның ауылшаруашылығы", q: "Қазақстанның негізгі астық дақылы", a: "бидай" },
+      { section: "VIII БӨЛІМ. ГЕОЭКОНОМИКА", topic: "Геоэкономика негіздері", q: "Экономикалық дамудың заңдылықтарын, стратегиялары мен тактикаларын зерттейтін ғылым", a: "геоэкономика" },
+      { section: "VIII БӨЛІМ. ГЕОЭКОНОМИКА", topic: "Геоэкономика негіздері", q: "Қазіргі әлемнің экономикалық кеңістік моделін жасаған американдық экономист", a: "И. Валлерстайн" },
+      { section: "VIII БӨЛІМ. ГЕОЭКОНОМИКА", topic: "Геоэкономика негіздері", q: "Валлерстайнның кеңістік моделі бойынша Қазақстанның орны", a: "жартылай периферия" },
+      { section: "VIII БӨЛІМ. ГЕОЭКОНОМИКА", topic: "Дүниежүзілік шаруашылық құрылымы", q: "ЖІӨ-нің басым бөлігін қызмет саласы беретін елдер", a: "постиндустриялы" },
+      { section: "VIII БӨЛІМ. ГЕОЭКОНОМИКА", topic: "Дамыған елдер", q: "Германияның қаржы орталығы", a: "Франкфурт" },
+      { section: "VIII БӨЛІМ. ГЕОЭКОНОМИКА", topic: "Дамыған елдер", q: "Ірі Роттердам порты орналасқан мемлекет", a: "Нидерланд" },
+      { section: "VIII БӨЛІМ. ГЕОЭКОНОМИКА", topic: "Қазақстанның АЭА мен технопарктері", q: "Қазақстанда жұмыс жасайтын арнайы экономикалық аймақ саны", a: "13" },
+      { section: "VIII БӨЛІМ. ГЕОЭКОНОМИКА", topic: "Бренд-менеджмент", q: "«Бренд-менеджмент» термині пайда болған жыл", a: "1931" }
+    ];
+
+    // =========================================================================
+    // 2. STORAGE KEYS & STATE
+    // =========================================================================
+    const DB_KEY = 'geo_platform_questions_v2';
+    const HIST_KEY = 'geo_platform_history_v2';
+    const THEME_KEY = 'geo_platform_theme_v2';
+
+    let QUESTIONS = [];
+    let selectedLength = 20;
+    let currentFilter = 'ALL'; // 'ALL' | 'SECTION::...' | 'TOPIC::...'
+    let currentLabel = 'Аралас тест';
+    let quizPool = [];
+    let currentIndex = 0;
+    let correctCount = 0;
+    let wrongCount = 0;
+    let answersLog = [];
+    let answeredCurrent = false;
+    let timerInterval = null;
+    let elapsedSeconds = 0;
+    let studyRenderLimit = 100;
+    let modalConfirmCallback = null;
+
+    // =========================================================================
+    // 3. INITIALIZATION
+    // =========================================================================
+    window.addEventListener('DOMContentLoaded', () => {
+      initTheme();
+      loadDatabase();
+      bindLengthButtons();
+      renderHome();
+      document.addEventListener('keydown', handleKeyShortcuts);
+    });
+
+    function initTheme() {
+      const saved = localStorage.getItem(THEME_KEY);
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const isDark = saved ? saved === 'dark' : prefersDark;
+      document.documentElement.classList.toggle('dark', isDark);
+      document.getElementById('theme-icon').textContent = isDark ? '☀️' : '🌙';
+    }
+
+    function toggleDarkMode() {
+      const isDark = document.documentElement.classList.toggle('dark');
+      localStorage.setItem(THEME_KEY, isDark ? 'dark' : 'light');
+      document.getElementById('theme-icon').textContent = isDark ? '☀️' : '🌙';
+    }
+
+    function loadDatabase() {
+      try {
+        const raw = localStorage.getItem(DB_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed) && parsed.length > 0) {
+            QUESTIONS = parsed;
+            return;
+          }
+        }
+      } catch (e) {
+        console.error('DB load error:', e);
+      }
+      QUESTIONS = DEFAULT_QUESTIONS.map((x, i) => ({ ...x, id: i + 1 }));
+    }
+
+    function persistDatabase() {
+      try {
+        localStorage.setItem(DB_KEY, JSON.stringify(QUESTIONS));
+      } catch (e) {
+        showToast('Жад толып қалды! Сұрақ санын азайтыңыз.', 'error');
+      }
+    }
+
+    function showToast(msg, type = 'success') {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.className = `fixed bottom-5 right-5 z-50 px-4 py-3 rounded-xl shadow-lg text-sm font-semibold text-white fade-in ${
+        type === 'error' ? 'bg-rose-600' : type === 'info' ? 'bg-indigo-600' : 'bg-emerald-600'
+      }`;
+      el.classList.remove('hidden');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => el.classList.add('hidden'), 3200);
+    }
+
+    // =========================================================================
+    // 4. NAVIGATION
+    // =========================================================================
+    function showView(viewId) {
+      ['home', 'import', 'quiz', 'results', 'study', 'history'].forEach(v => {
+        document.getElementById(`view-${v}`).classList.add('hidden');
+      });
+      document.getElementById(`view-${viewId}`).classList.remove('hidden');
+
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        btn.className = 'nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium transition whitespace-nowrap text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white';
+      });
+      const active = document.getElementById(`nav-${viewId}`);
+      if (active) {
+        active.className = 'nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition whitespace-nowrap bg-white dark:bg-slate-900 text-indigo-700 dark:text-indigo-400 shadow-sm';
+      }
+
+      if (viewId === 'home') renderHome();
+      if (viewId === 'study') { initStudyFilters(); renderStudyList(); }
+      if (viewId === 'history') renderHistory();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function bindLengthButtons() {
+      const updateUI = () => {
+        document.querySelectorAll('.len-btn').forEach(b => {
+          const val = b.dataset.len === 'ALL' ? 'ALL' : parseInt(b.dataset.len, 10);
+          if (val === selectedLength) {
+            b.className = 'len-btn px-3.5 py-2 rounded-xl text-sm font-semibold border border-indigo-600 bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 transition';
+          } else {
+            b.className = 'len-btn px-3.5 py-2 rounded-xl text-sm font-semibold border border-slate-200 dark:border-slate-700 hover:border-indigo-400 text-slate-700 dark:text-slate-300 transition';
+          }
+        });
+      };
+      document.querySelectorAll('.len-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          selectedLength = btn.dataset.len === 'ALL' ? 'ALL' : parseInt(btn.dataset.len, 10);
+          updateUI();
+        });
+      });
+      updateUI();
+    }
+
+    // =========================================================================
+    // 5. SMART BULK IMPORTER PARSER
+    // =========================================================================
+    function handleFileUpload(event) {
+      const file = event.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        document.getElementById('import-textarea').value = e.target.result || '';
+        previewImport();
+        showToast(`Файл жүктелді: ${file.name}`, 'info');
+      };
+      reader.readAsText(file, 'UTF-8');
+    }
+
+    function parseBulkText(text, skipDuplicates = true) {
+      const lines = text.split(/\r?\n/);
+      let currentSection = 'Жалпы бөлім';
+      let currentTopic = 'Негізгі тақырып';
+      const parsed = [];
+      const seen = new Set();
+      let duplicates = 0;
+
+      const sectionRegex = /^(?:[IVXLCDM]+\s*БӨЛІМ|БӨЛІМ\s*[IVXLCDM\d]+)/i;
+      const numberedPrefixRegex = /^\d+[\.\)\-]\s*/;
+
+      for (let rawLine of lines) {
+        const line = rawLine.trim();
+        if (!line) continue;
+
+        // Detect major section headers (e.g., VII БӨЛІМ. ЭКОНОМИКАЛЫҚ ГЕОГРАФИЯ)
+        if (sectionRegex.test(line) && !line.includes(':')) {
+          currentSection = line;
+          currentTopic = line;
+          continue;
+        }
+
+        // Check if line contains a colon ":"
+        const colonIdx = line.indexOf(':');
+        if (colonIdx === -1) {
+          // Short header line without colon -> treat as subtopic header
+          if (line.length >= 3 && line.length <= 100 && !/^\d+[\.\)]?$/.test(line)) {
+            currentTopic = line.replace(numberedPrefixRegex, '').trim();
+          }
+          continue;
+        }
+
+        // Split on FIRST colon
+        let qPart = line.slice(0, colonIdx).replace(numberedPrefixRegex, '').trim();
+        let aPart = line.slice(colonIdx + 1).trim();
+
+        // Skip invalid lines (empty question or empty answer, or lone ":")
+        if (qPart.length < 3 || aPart.length < 1) continue;
+        // Skip pure metadata lines like "http:"
+        if (/^https?$/i.test(qPart)) continue;
+
+        const key = qPart.toLowerCase().replace(/\s+/g, ' ');
+        if (skipDuplicates && seen.has(key)) {
+          duplicates++;
+          continue;
+        }
+        seen.add(key);
+
+        parsed.push({
+          section: currentSection,
+          topic: currentTopic,
+          q: qPart,
+          a: aPart
+        });
+      }
+
+      return { parsed, duplicates };
+    }
+
+    function previewImport() {
+      const text = document.getElementById('import-textarea').value;
+      const wrap = document.getElementById('import-preview');
+      if (!text.trim()) {
+        wrap.classList.add('hidden');
+        return;
+      }
+      const skipDup = document.getElementById('import-dedupe').checked;
+      const { parsed, duplicates } = parseBulkText(text, skipDup);
+      const uniqueTopics = [...new Set(parsed.map(p => p.topic))];
+
+      document.getElementById('prev-q-count').textContent = parsed.length;
+      document.getElementById('prev-t-count').textContent = uniqueTopics.length;
+      document.getElementById('prev-dup-count').textContent = duplicates;
+
+      const listEl = document.getElementById('prev-topics-list');
+      listEl.innerHTML = uniqueTopics.slice(0, 12).map(t =>
+        `<span class="bg-white/80 dark:bg-slate-900 px-2 py-0.5 rounded-md border border-slate-200 dark:border-slate-700">${escapeHtml(t)}</span>`
+      ).join('') + (uniqueTopics.length > 12 ? `<span class="px-2 py-0.5 text-slate-500">+ тағы ${uniqueTopics.length - 12} тақырып</span>` : '');
+
+      wrap.classList.remove('hidden');
+    }
+
+    function saveImportedQuestions(mode = 'replace') {
+      const text = document.getElementById('import-textarea').value;
+      if (!text.trim()) {
+        showToast('Алдымен мәтін қойыңыз немесе .txt файл таңдаңыз!', 'error');
+        return;
+      }
+      const skipDup = document.getElementById('import-dedupe').checked;
+      const { parsed } = parseBulkText(text, skipDup);
+
+      if (parsed.length < 4) {
+        showToast('Кем дегенде 4 сұрақ табылуы керек. Мәтін форматын тексеріңіз.', 'error');
+        return;
+      }
+
+      if (mode === 'replace') {
+        QUESTIONS = parsed.map((x, idx) => ({ ...x, id: idx + 1 }));
+      } else {
+        const existingKeys = new Set(QUESTIONS.map(q => q.q.toLowerCase().trim()));
+        const toAdd = skipDup
+          ? parsed.filter(p => !existingKeys.has(p.q.toLowerCase().trim()))
+          : parsed;
+        const startId = QUESTIONS.length + 1;
+        QUESTIONS = QUESTIONS.concat(toAdd.map((x, idx) => ({ ...x, id: startId + idx })));
+      }
+
+      persistDatabase();
+      showToast(`Сәтті! Базада барлығы ${QUESTIONS.length} сұрақ сақталды.`);
+      showView('home');
+    }
+
+    function resetToDefaultDB() {
+      openModal(
+        'Базаны әдепкіге қайтару',
+        'Барлық жүктелген сұрақтар өшіріліп, бастапқы 22 үлгі сұрақ қалдырылады. Жалғастырасыз ба?',
+        () => {
+          QUESTIONS = DEFAULT_QUESTIONS.map((x, i) => ({ ...x, id: i + 1 }));
+          localStorage.removeItem(DB_KEY);
+          document.getElementById('import-textarea').value = '';
+          previewImport();
+          showToast('База әдепкі күйге қайтарылды.', 'info');
+          renderHome();
+        }
+      );
+    }
+
+    // =========================================================================
+    // 6. HOME RENDERING
+    // =========================================================================
+    function getTopicStats() {
+      const sectionMap = {};
+      const topicMap = {};
+      for (const item of QUESTIONS) {
+        sectionMap[item.section] = (sectionMap[item.section] || 0) + 1;
+        if (!topicMap[item.topic]) {
+          topicMap[item.topic] = { name: item.topic, section: item.section, count: 0 };
+        }
+        topicMap[item.topic].count++;
+      }
+      return { sections: Object.entries(sectionMap), topics: Object.values(topicMap) };
+    }
+
+    function getBestScore(filterKey) {
+      const hist = getHistory().filter(h => h.filterKey === filterKey);
+      if (!hist.length) return null;
+      return Math.max(...hist.map(h => h.percent));
+    }
+
+    function renderHome() {
+      const { sections, topics } = getTopicStats();
+      document.getElementById('home-total-q').textContent = QUESTIONS.length;
+      document.getElementById('home-total-topics').textContent = topics.length;
+      document.getElementById('count-all-badge').textContent = `${QUESTIONS.length} сұрақ`;
+      document.getElementById('topics-count-label').textContent = `Барлығы ${topics.length} тақырып`;
+
+      // Major sections
+      const majorEl = document.getElementById('major-sections-grid');
+      majorEl.innerHTML = sections.slice(0, 4).map(([secName, count]) => {
+        const key = `SECTION::${secName}`;
+        const best = getBestScore(key);
+        return `
+          <button onclick="startQuiz('${escapeAttr(key)}', '${escapeAttr(secName)}')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm transition flex flex-col justify-between gap-3 group">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold text-indigo-600 dark:text-indigo-400 uppercase tracking-wider">Негізгі бөлім</span>
+                ${best !== null ? `<span class="text-xs font-bold px-2 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300">Үздік: ${best}%</span>` : ''}
+              </div>
+              <div class="font-bold text-slate-900 dark:text-white text-base mt-1 leading-snug">${escapeHtml(secName)}</div>
+            </div>
+            <div class="flex items-center justify-between text-xs font-semibold text-slate-500 dark:text-slate-400">
+              <span>${count} сұрақ</span>
+              <span class="text-indigo-600 dark:text-indigo-400 group-hover:translate-x-1 transition">Бастау →</span>
+            </div>
+          </button>
+        `;
+      }).join('');
+
+      // Subtopics
+      const topicsEl = document.getElementById('topics-grid');
+      topicsEl.innerHTML = topics.map(t => {
+        const key = `TOPIC::${t.name}`;
+        const best = getBestScore(key);
+        return `
+          <button onclick="startQuiz('${escapeAttr(key)}', '${escapeAttr(t.name)}')" class="text-left bg-white dark:bg-slate-900 hover:border-indigo-400 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm hover:shadow transition flex flex-col justify-between gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                ${t.count} сұрақ
+              </span>
+              ${best !== null
+                ? `<span class="text-xs font-bold px-2.5 py-1 rounded-full ${best >= 75 ? 'bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300' : best >= 50 ? 'bg-amber-50 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300' : 'bg-rose-50 dark:bg-rose-950/60 text-rose-700 dark:text-rose-300'}">${best}%</span>`
+                : `<span class="text-xs text-slate-400">Жаңа</span>`}
+            </div>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-snug">${escapeHtml(t.name)}</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">${escapeHtml(t.section)}</div>
+            </div>
+          </button>
+        `;
+      }).join('');
+    }
+
+    // =========================================================================
+    // 7. QUIZ ENGINE
+    // =========================================================================
+    function shuffle(arr) {
+      const a = [...arr];
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    function startQuiz(filterKey, label, customPool = null) {
+      currentFilter = filterKey;
+      currentLabel = customPool ? 'Қателермен жұмыс' : label;
+
+      let pool = [];
+      if (customPool) {
+        pool = [...customPool];
+      } else if (filterKey === 'ALL') {
+        pool = [...QUESTIONS];
+      } else if (filterKey.startsWith('SECTION::')) {
+        const sec = filterKey.slice('SECTION::'.length);
+        pool = QUESTIONS.filter(q => q.section === sec);
+      } else if (filterKey.startsWith('TOPIC::')) {
+        const top = filterKey.slice('TOPIC::'.length);
+        pool = QUESTIONS.filter(q => q.topic === top);
+      }
+
+      if (!pool.length) {
+        showToast('Бұл бөлімде сұрақ табылмады.', 'error');
+        return;
+      }
+
+      const shouldShuffleQ = document.getElementById('opt-shuffle-q').checked;
+      if (shouldShuffleQ) pool = shuffle(pool);
+      if (!customPool && selectedLength !== 'ALL') {
+        pool = pool.slice(0, selectedLength);
+      }
+
+      quizPool = pool;
+      currentIndex = 0;
+      correctCount = 0;
+      wrongCount = 0;
+      answersLog = [];
+      elapsedSeconds = 0;
+
+      document.getElementById('quiz-topic-label').textContent = currentLabel;
+      document.getElementById('quiz-correct-count').textContent = '0';
+      document.getElementById('quiz-wrong-count').textContent = '0';
+
+      showView('quiz');
+      startTimer();
+      renderQuestion();
+    }
+
+    function buildOptions(question) {
+      const target = question.a.toLowerCase();
+      const sameTopicAnswers = [...new Set(
+        QUESTIONS
+          .filter(x => x.topic === question.topic && x.a.toLowerCase() !== target)
+          .map(x => x.a)
+      )];
+
+      let distractors = shuffle(sameTopicAnswers).slice(0, 3);
+      if (distractors.length < 3) {
+        const allOtherAnswers = [...new Set(
+          QUESTIONS
+            .filter(x => x.a.toLowerCase() !== target && !distractors.includes(x.a))
+            .map(x => x.a)
+        )];
+        distractors = distractors.concat(shuffle(allOtherAnswers).slice(0, 3 - distractors.length));
+      }
+
+      const options = [question.a, ...distractors];
+      return document.getElementById('opt-shuffle-a').checked ? shuffle(options) : options;
+    }
+
+    function renderQuestion() {
+      answeredCurrent = false;
+      const item = quizPool[currentIndex];
+      const total = quizPool.length;
+
+      document.getElementById('quiz-progress-text').textContent = `${currentIndex + 1} / ${total} сұрақ`;
+      document.getElementById('quiz-progress-bar').style.width = `${((currentIndex + 1) / total) * 100}%`;
+      document.getElementById('quiz-q-section').textContent = item.topic || item.section;
+      document.getElementById('quiz-question-text').textContent = item.q.endsWith('?') ? item.q : `${item.q}?`;
+
+      const feedback = document.getElementById('quiz-feedback');
+      feedback.classList.add('hidden');
+
+      const btnNext = document.getElementById('btn-next-q');
+      btnNext.disabled = true;
+      btnNext.textContent = currentIndex === total - 1 ? 'Нәтижені көру →' : 'Келесі сұрақ →';
+      btnNext.className = 'ml-auto px-6 py-2.5 rounded-xl font-semibold text-sm transition bg-slate-200 dark:bg-slate-800 text-slate-400 cursor-not-allowed';
+
+      const options = buildOptions(item);
+      document.getElementById('quiz-options').innerHTML = options.map((opt, idx) => `
+        <button data-opt="${escapeAttr(opt)}" onclick="selectOption(this)" class="opt-btn w-full text-left p-4 rounded-xl border border-slate-200 dark:border-slate-700 hover:border-indigo-400 hover:bg-indigo-50/40 dark:hover:bg-indigo-950/30 transition flex items-start gap-3 text-sm sm:text-base font-medium text-slate-800 dark:text-slate-100">
+          <span class="w-7 h-7 shrink-0 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-bold text-xs flex items-center justify-center mt-0.5">${idx + 1}</span>
+          <span>${escapeHtml(opt)}</span>
+        </button>
+      `).join('');
+    }
+
+    function selectOption(btn) {
+      if (answeredCurrent) return;
+      answeredCurrent = true;
+
+      const item = quizPool[currentIndex];
+      const chosen = btn.dataset.opt;
+      const isCorrect = chosen === item.a;
+
+      if (isCorrect) correctCount++;
+      else wrongCount++;
+
+      document.getElementById('quiz-correct-count').textContent = correctCount;
+      document.getElementById('quiz-wrong-count').textContent = wrongCount;
+      answersLog.push({ question: item, chosen, correct: item.a, isCorrect });
+
+      document.querySelectorAll('.opt-btn').forEach(b => {
+        b.disabled = true;
+        const val = b.dataset.opt;
+        if (val === item.a) {
+          b.className = 'opt-btn w-full text-left p-4 rounded-xl border-2 border-emerald-500 bg-emerald-50 dark:bg-emerald-950/50 text-emerald-900 dark:text-emerald-200 flex items-start gap-3 text-sm sm:text-base font-semibold';
+          b.querySelector('span').className = 'w-7 h-7 shrink-0 rounded-lg bg-emerald-500 text-white font-bold text-xs flex items-center justify-center mt-0.5';
+        } else if (b === btn && !isCorrect) {
+          b.className = 'opt-btn w-full text-left p-4 rounded-xl border-2 border-rose-500 bg-rose-50 dark:bg-rose-950/50 text-rose-900 dark:text-rose-200 flex items-start gap-3 text-sm sm:text-base font-semibold';
+          b.querySelector('span').className = 'w-7 h-7 shrink-0 rounded-lg bg-rose-500 text-white font-bold text-xs flex items-center justify-center mt-0.5';
+        } else {
+          b.className = 'opt-btn w-full text-left p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 text-slate-400 flex items-start gap-3 text-sm sm:text-base';
+        }
+      });
+
+      const feedback = document.getElementById('quiz-feedback');
+      feedback.classList.remove('hidden');
+      if (isCorrect) {
+        feedback.className = 'rounded-xl p-4 text-sm font-semibold bg-emerald-50 dark:bg-emerald-950/50 text-emerald-800 dark:text-emerald-200 border border-emerald-200 dark:border-emerald-900';
+        feedback.textContent = '✅ Дұрыс жауап!';
+      } else {
+        feedback.className = 'rounded-xl p-4 text-sm font-semibold bg-rose-50 dark:bg-rose-950/50 text-rose-800 dark:text-rose-200 border border-rose-200 dark:border-rose-900';
+        feedback.textContent = `❌ Қате. Дұрыс жауап: ${item.a}`;
+      }
+
+      const btnNext = document.getElementById('btn-next-q');
+      btnNext.disabled = false;
+      btnNext.className = 'ml-auto px-6 py-2.5 rounded-xl font-semibold text-sm transition bg-indigo-600 hover:bg-indigo-700 text-white shadow-sm';
+    }
+
+    function nextQuestion() {
+      if (!answeredCurrent) return;
+      if (currentIndex < quizPool.length - 1) {
+        currentIndex++;
+        renderQuestion();
+      } else {
+        finishQuiz();
+      }
+    }
+
+    function finishQuiz() {
+      stopTimer();
+      const total = quizPool.length;
+      const percent = Math.round((correctCount / total) * 100);
+
+      saveHistoryEntry({
+        date: new Date().toLocaleString('kk-KZ'),
+        filterKey: currentFilter,
+        topicName: currentLabel,
+        total,
+        correct: correctCount,
+        wrong: wrongCount,
+        percent,
+        time: formatTime(elapsedSeconds)
+      });
+
+      let badgeText = '';
+      let badgeClass = '';
+      if (percent >= 90) {
+        badgeText = '🏆 Өте жақсы! (90–100%)';
+        badgeClass = 'bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300';
+      } else if (percent >= 75) {
+        badgeText = '🌟 Жақсы! (75–89%)';
+        badgeClass = 'bg-blue-100 dark:bg-blue-950 text-blue-800 dark:text-blue-300';
+      } else if (percent >= 50) {
+        badgeText = '👍 Орташа (50–74%)';
+        badgeClass = 'bg-amber-100 dark:bg-amber-950 text-amber-800 dark:text-amber-300';
+      } else {
+        badgeText = '📚 Қайталау керек (<50%)';
+        badgeClass = 'bg-rose-100 dark:bg-rose-950 text-rose-800 dark:text-rose-300';
+      }
+
+      document.getElementById('res-badge').textContent = badgeText;
+      document.getElementById('res-badge').className = `inline-block px-4 py-1.5 rounded-full text-sm font-bold ${badgeClass}`;
+      document.getElementById('res-topic').textContent = currentLabel;
+      document.getElementById('res-percent').textContent = `${percent}%`;
+      document.getElementById('res-correct').textContent = correctCount;
+      document.getElementById('res-wrong').textContent = wrongCount;
+      document.getElementById('res-time').textContent = formatTime(elapsedSeconds);
+
+      const retryBtn = document.getElementById('btn-retry-wrong');
+      if (wrongCount > 0) retryBtn.classList.remove('hidden');
+      else retryBtn.classList.add('hidden');
+
+      renderReview('all');
+      showView('results');
+    }
+
+    function renderReview(filter) {
+      const items = filter === 'wrong' ? answersLog.filter(a => !a.isCorrect) : answersLog;
+      const list = document.getElementById('review-list');
+      if (!items.length) {
+        list.innerHTML = `<div class="text-sm text-slate-500 text-center py-6">Бұл санатта сұрақ жоқ 🎉</div>`;
+        return;
+      }
+      list.innerHTML = items.map((entry, i) => `
+        <div class="p-4 rounded-xl border ${entry.isCorrect ? 'border-emerald-200 dark:border-emerald-900 bg-emerald-50/40 dark:bg-emerald-950/30' : 'border-rose-200 dark:border-rose-900 bg-rose-50/40 dark:bg-rose-950/30'} text-sm space-y-1.5">
+          <div class="font-bold text-slate-900 dark:text-white">${i + 1}. ${escapeHtml(entry.question.q)}</div>
+          <div class="flex flex-wrap gap-x-4 gap-y-1 text-xs sm:text-sm">
+            <span class="${entry.isCorrect ? 'text-emerald-700 dark:text-emerald-300' : 'text-rose-700 dark:text-rose-300'}"><b>Сіздің жауап:</b> ${escapeHtml(entry.chosen)}</span>
+            ${!entry.isCorrect ? `<span class="text-emerald-700 dark:text-emerald-300"><b>Дұрыс жауап:</b> ${escapeHtml(entry.correct)}</span>` : ''}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function retryWrongAnswers() {
+      const wrongQs = answersLog.filter(a => !a.isCorrect).map(a => a.question);
+      if (wrongQs.length) startQuiz(currentFilter, currentLabel, wrongQs);
+    }
+
+    function restartSameQuiz() {
+      startQuiz(currentFilter, currentLabel);
+    }
+
+    function confirmExitQuiz() {
+      openModal(
+        'Тесттен шығу',
+        'Ағымдағы прогресс сақталмайды. Шынымен шыққыңыз келе ме?',
+        () => { stopTimer(); showView('home'); }
+      );
+    }
+
+    function handleKeyShortcuts(e) {
+      if (document.getElementById('view-quiz').classList.contains('hidden')) return;
+      if (['1', '2', '3', '4'].includes(e.key) && !answeredCurrent) {
+        const btns = document.querySelectorAll('.opt-btn');
+        const idx = parseInt(e.key, 10) - 1;
+        if (btns[idx]) btns[idx].click();
+      } else if (e.key === 'Enter' && answeredCurrent) {
+        e.preventDefault();
+        nextQuestion();
+      }
+    }
+
+    function startTimer() {
+      stopTimer();
+      document.getElementById('quiz-timer').textContent = '00:00';
+      timerInterval = setInterval(() => {
+        elapsedSeconds++;
+        document.getElementById('quiz-timer').textContent = formatTime(elapsedSeconds);
+      }, 1000);
+    }
+
+    function stopTimer() {
+      if (timerInterval) clearInterval(timerInterval);
+      timerInterval = null;
+    }
+
+    function formatTime(sec) {
+      return `${String(Math.floor(sec / 60)).padStart(2, '0')}:${String(sec % 60).padStart(2, '0')}`;
+    }
+
+    // =========================================================================
+    // 8. STUDY DATABASE
+    // =========================================================================
+    function initStudyFilters() {
+      const { topics } = getTopicStats();
+      const sel = document.getElementById('study-topic-filter');
+      const current = sel.value;
+      sel.innerHTML = `<option value="ALL">Барлық тақырыптар (${QUESTIONS.length})</option>` +
+        topics.map(t => `<option value="${escapeAttr(t.name)}">${escapeHtml(t.name)} (${t.count})</option>`).join('');
+      if ([...sel.options].some(o => o.value === current)) sel.value = current;
+      studyRenderLimit = 100;
+    }
+
+    function renderStudyList() {
+      const query = document.getElementById('study-search').value.trim().toLowerCase();
+      const topic = document.getElementById('study-topic-filter').value;
+      const filtered = QUESTIONS.filter(item => {
+        const matchTopic = topic === 'ALL' || item.topic === topic;
+        const matchQuery = !query || item.q.toLowerCase().includes(query) || item.a.toLowerCase().includes(query);
+        return matchTopic && matchQuery;
+      });
+
+      document.getElementById('study-count').textContent = `Табылды: ${filtered.length} сұрақ`;
+      const slice = filtered.slice(0, studyRenderLimit);
+      const list = document.getElementById('study-list');
+      const moreWrap = document.getElementById('study-load-more-wrap');
+
+      if (!filtered.length) {
+        list.innerHTML = `<div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-8 text-center text-slate-500 text-sm">Ештеңе табылмады.</div>`;
+        moreWrap.classList.add('hidden');
+        return;
+      }
+
+      list.innerHTML = slice.map((item, i) => `
+        <div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-4 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <div class="text-xs font-semibold text-indigo-600 dark:text-indigo-400 mb-0.5">${escapeHtml(item.topic)}</div>
+            <div class="font-semibold text-slate-900 dark:text-white text-sm sm:text-base">${i + 1}. ${escapeHtml(item.q)}</div>
+          </div>
+          <div class="sm:text-right bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-100 dark:border-emerald-900 px-3 py-1.5 rounded-lg text-sm font-bold text-emerald-700 dark:text-emerald-300 shrink-0">
+            ${escapeHtml(item.a)}
+          </div>
+        </div>
+      `).join('');
+
+      if (filtered.length > studyRenderLimit) moreWrap.classList.remove('hidden');
+      else moreWrap.classList.add('hidden');
+    }
+
+    // =========================================================================
+    // 9. HISTORY
+    // =========================================================================
+    function getHistory() {
+      try {
+        return JSON.parse(localStorage.getItem(HIST_KEY)) || [];
+      } catch {
+        return [];
+      }
+    }
+
+    function saveHistoryEntry(entry) {
+      const hist = getHistory();
+      hist.unshift(entry);
+      localStorage.setItem(HIST_KEY, JSON.stringify(hist.slice(0, 100)));
+    }
+
+    function renderHistory() {
+      const hist = getHistory();
+      const list = document.getElementById('history-list');
+      if (!hist.length) {
+        list.innerHTML = `<div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-8 text-center text-slate-500 text-sm">Әзірге тапсырылған тесттер жоқ. «Тест таңдау» бөлімінен бастаңыз!</div>`;
+        return;
+      }
+      list.innerHTML = hist.map(h => `
+        <div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-4 shadow-sm flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base">${escapeHtml(h.topicName)}</div>
+            <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">${h.date} • Уақыты: ${h.time}</div>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="text-xs font-semibold text-emerald-700 dark:text-emerald-300 bg-emerald-50 dark:bg-emerald-950/60 px-2.5 py-1 rounded-lg">${h.correct}/${h.total}</span>
+            <span class="text-lg font-extrabold ${h.percent >= 75 ? 'text-emerald-600 dark:text-emerald-400' : h.percent >= 50 ? 'text-amber-600 dark:text-amber-400' : 'text-rose-600 dark:text-rose-400'}">${h.percent}%</span>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function clearHistory() {
+      openModal(
+        'Тарихты тазалау',
+        'Барлық сақталған тест нәтижелері өшіріледі. Жалғастырасыз ба?',
+        () => {
+          localStorage.removeItem(HIST_KEY);
+          renderHistory();
+          showToast('Тарих тазаланды.', 'info');
+        }
+      );
+    }
+
+    // =========================================================================
+    // 10. MODAL & HELPERS
+    // =========================================================================
+    function openModal(title, body, onConfirm) {
+      document.getElementById('modal-title').textContent = title;
+      document.getElementById('modal-body').textContent = body;
+      modalConfirmCallback = onConfirm;
+      document.getElementById('modal-confirm').onclick = () => {
+        if (modalConfirmCallback) modalConfirmCallback();
+        closeModal();
+      };
+      document.getElementById('modal-overlay').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('modal-overlay').classList.add('hidden');
+      modalConfirmCallback = null;
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+
+    function escapeAttr(str) {
+      return String(str).replace(/'/g, '&#039;').replace(/"/g, '&quot;');
+    }
+  </script>
+
+</body></html>
